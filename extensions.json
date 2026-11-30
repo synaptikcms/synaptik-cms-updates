@@ -167,44 +167,44 @@
             "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/slab-v1.0.3/slab/preview.webp"
         },
         "sudo": {
-            "version": "1.0.2",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/sudo-v1.0.2/sudo-theme-synaptikcms.zip",
+            "version": "1.0.3",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/sudo-v1.0.3/sudo-theme-synaptikcms.zip",
             "name": "Sudo",
             "description": "IDE-inspired developer theme: fixed sidebar file-tree navigation, a file tab bar, a directory-listing home and archive view instead of card grids, and a status bar footer. Monospace throughout, automatic light/dark via prefers-color-scheme, no JavaScript required.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/sudo-v1.0.2/sudo/preview.webp"
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/sudo-v1.0.3/sudo/preview.webp"
         },
         "synaptik-docs": {
-            "version": "1.1.9",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/synaptik-docs-v1.1.9/synaptik-docs-theme-synaptikcms.zip",
+            "version": "1.1.10",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/synaptik-docs-v1.1.10/synaptik-docs-theme-synaptikcms.zip",
             "name": "Synaptik-docs",
             "description": "A clean, documentation-focused theme with a collapsible sidebar, in-page TOC, light/dark mode toggle, and inline search dropdown. Designed for structured technical content.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/synaptik-docs-v1.1.9/synaptik-docs/preview.webp",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/synaptik-docs-v1.1.10/synaptik-docs/preview.webp",
             "info_url": "https://synaptikcms.com/theme-info/synaptik-docs-theme/",
             "demo_url": "theme-info/synaptik-docs-theme/"
         },
         "vanta": {
-            "version": "1.0.4",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/vanta-v1.0.4/vanta-theme-synaptikcms.zip",
+            "version": "1.0.5",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/vanta-v1.0.5/vanta-theme-synaptikcms.zip",
             "name": "Vanta",
             "description": "A dark editorial theme with bold typography, bright green accent colour, top navigation, dropdown search field and card-based grid layout.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/vanta-v1.0.4/vanta/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/vanta-v1.0.5/vanta/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/vanta-theme/",
             "demo_url": "theme-info/vanta-theme/"
         },
         "vitae": {
-            "version": "1.0.3",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/vitae-v1.0.3/vitae-theme-synaptikcms.zip",
+            "version": "1.0.4",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/vitae-v1.0.4/vitae-theme-synaptikcms.zip",
             "name": "Vitae",
             "description": "CV/portfolio theme with identity card hero, animated skill bars, experience timeline, masonry project grid, dark/light toggle, and styled contact form. All CV data is managed from a single admin page.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/vitae-v1.0.3/vitae/preview.webp",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/vitae-v1.0.4/vitae/preview.webp",
             "info_url": "https://synaptikcms.com/theme-info/vitae-theme/",
             "demo_url": "theme-info/vitae-theme/"
         },
