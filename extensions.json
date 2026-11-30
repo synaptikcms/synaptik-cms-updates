@@ -1,106 +1,106 @@
 {
     "themes": {
         "default": {
-            "version": "1.0.4",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/default-v1.0.4/default-theme-synaptikcms.zip",
+            "version": "1.0.5",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/default-v1.0.5/default-theme-synaptikcms.zip",
             "name": "Mono",
             "description": "A sidebar-first minimalist theme, ideal for writers and bloggers. Fixed left navigation, warm off-white palette, and a title-list layout that keeps the focus on content over decoration.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/default-v1.0.4/default/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/default-v1.0.5/default/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/mono-theme/",
             "demo_url": "theme-info/mono-theme/"
         },
         "atrium": {
-            "version": "1.0.4",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/atrium-v1.0.4/atrium-theme-synaptikcms.zip",
+            "version": "1.0.5",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/atrium-v1.0.5/atrium-theme-synaptikcms.zip",
             "name": "Atrium",
             "description": "Editorial gallery-grade theme inspired by contemporary art spaces. Generous whitespace, oversized serif typography, curtain page transitions, scroll-driven reveals, a soft custom cursor, and an ink-spread dark/light switcher. Ships with two distinctive page templates: a corporate studio landing and an exhibition program page.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/atrium-v1.0.4/atrium/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/atrium-v1.0.5/atrium/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/atrium-theme/",
             "demo_url": "theme-info/atrium-theme/"
         },
         "axion": {
-            "version": "1.0.4",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/axion-v1.0.4/axion-theme-synaptikcms.zip",
+            "version": "1.0.5",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/axion-v1.0.5/axion-theme-synaptikcms.zip",
             "name": "Axion",
             "description": "An editorial, asymmetric flagship theme with a floating pill navigation, oversized typographic hero, distinctive section layouts for each page template (corporate walkthrough, personal long-form, editorial blog, bento portfolio, split contact), full shortcode and gallery styling, and refined animations.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/axion-v1.0.4/axion/preview.webp",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/axion-v1.0.5/axion/preview.webp",
             "info_url": "https://synaptikcms.com/theme-info/axion-theme/",
             "demo_url": "theme-info/axion-theme/"
         },
         "blueish": {
-            "version": "1.3.5",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/blueish-v1.3.5/blueish-theme-synaptikcms.zip",
+            "version": "1.3.6",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/blueish-v1.3.6/blueish-theme-synaptikcms.zip",
             "name": "Blueish",
             "description": "A dark navy variation of Darkish Theme — same condensed display typography, same layout, swapped to a deep blue-slate background with orange highlights.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/blueish-v1.3.5/blueish/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/blueish-v1.3.6/blueish/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/blueish-theme/",
             "demo_url": "theme-info/blueish-theme/"
         },
         "darkish": {
-            "version": "1.3.5",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/darkish-v1.3.5/darkish-theme-synaptikcms.zip",
+            "version": "1.3.6",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/darkish-v1.3.6/darkish-theme-synaptikcms.zip",
             "name": "Darkish",
             "description": "A dark theme with a near-black green-tinted background, condensed display headings, contrasted body text, and green highlights throughout.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/darkish-v1.3.5/darkish/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/darkish-v1.3.6/darkish/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/darkish-theme/",
             "demo_url": "theme-info/darkish-theme/"
         },
         "dispatch": {
-            "version": "1.0.2",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/dispatch-v1.0.2/dispatch-theme-synaptikcms.zip",
+            "version": "1.0.3",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/dispatch-v1.0.3/dispatch-theme-synaptikcms.zip",
             "name": "Dispatch",
             "description": "Ultra-minimal single-column blog theme. A thin changelog-style timeline rail marks the latest articles by date on the homepage and archive listings, with a single coral accent and generous whitespace. Ships with Wide and Changelog page templates.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/dispatch-v1.0.2/dispatch/preview.webp"
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/dispatch-v1.0.3/dispatch/preview.webp"
         },
         "gazette": {
-            "version": "1.0.3",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/gazette-v1.0.3/gazette-theme-synaptikcms.zip",
+            "version": "1.0.4",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/gazette-v1.0.4/gazette-theme-synaptikcms.zip",
             "name": "Gazette",
             "description": "Print-newspaper theme for chronological blogs. Masthead header, full-serif typography with drop caps, and a persistent dated-archive sidebar on every page. Ships with Full Width and Archive page templates.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/gazette-v1.0.3/gazette/preview.webp"
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/gazette-v1.0.4/gazette/preview.webp"
         },
         "ink": {
-            "version": "1.0.4",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/ink-v1.0.4/ink-theme-synaptikcms.zip",
+            "version": "1.0.5",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/ink-v1.0.5/ink-theme-synaptikcms.zip",
             "name": "Ink",
             "description": "Clean, minimalist editorial theme for writers and bloggers. Light/Dark switch, big type, clean masonry card grid, burger menu, and nothing to distract from the content.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/ink-v1.0.4/ink/preview.webp",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/ink-v1.0.5/ink/preview.webp",
             "info_url": "https://synaptikcms.com/theme-info/ink-theme/",
             "demo_url": "theme-info/ink-theme/"
         },
         "linen": {
-            "version": "1.0.1",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/linen-v1.0.1/linen-theme-synaptikcms.zip",
+            "version": "1.0.2",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/linen-v1.0.2/linen-theme-synaptikcms.zip",
             "name": "Linen",
             "description": "Warm, handmade-feeling theme for small businesses, artisans and personal blogs. Centered masthead header, true masonry card grid with organic image heights and a gentle tilt, rounded paper-card content view, peach and sage pastel palette. System serif headings, zero external requests.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/linen-v1.0.1/linen/preview.webp"
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/linen-v1.0.2/linen/preview.webp"
         },
         "myelin": {
-            "version": "1.0.4",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/myelin-v1.0.4/myelin-theme-synaptikcms.zip",
+            "version": "1.0.5",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/myelin-v1.0.5/myelin-theme-synaptikcms.zip",
             "name": "Myelin",
             "description": "An ultra-clean, versatile flagship theme inspired by neural anatomy. Warm neutral palette, refined typography, subtle animations, and dedicated page templates for corporate, personal, blog and portfolio sites. Ships with a sticky dropdown navigation, full shortcode and gallery styling, polished contact form, related content, and custom fields.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/myelin-v1.0.4/myelin/preview.webp",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/myelin-v1.0.5/myelin/preview.webp",
             "info_url": "https://synaptikcms.com/theme-info/myelin-theme/",
             "demo_url": "theme-info/myelin-theme/"
         },
@@ -116,55 +116,55 @@
             "demo_url": "theme-info/natura-theme/"
         },
         "nova": {
-            "version": "1.1.6",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/nova-v1.1.6/nova-theme-synaptikcms.zip",
+            "version": "1.1.7",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/nova-v1.1.7/nova-theme-synaptikcms.zip",
             "name": "Nova",
             "description": "A modern, animated theme featuring a full-screen hero, sticky transparent header with burger navigation, orange and teal accents on a clean white canva.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/nova-v1.1.6/nova/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/nova-v1.1.7/nova/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/nova-theme/",
             "demo_url": "theme-info/nova-theme/"
         },
         "portfolio": {
-            "version": "1.1.7",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/portfolio-v1.1.7/portfolio-theme-synaptikcms.zip",
+            "version": "1.1.8",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/portfolio-v1.1.8/portfolio-theme-synaptikcms.zip",
             "name": "Portfolio",
             "description": "A vibrant, animated portfolio theme for artists and creative professionals. Features a bento-grid layout, bold typography, and rich project display.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/portfolio-v1.1.7/portfolio/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/portfolio-v1.1.8/portfolio/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/portfolio-theme/",
             "demo_url": "theme-info/portfolio-theme/"
         },
         "prism": {
-            "version": "1.0.5",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/prism-v1.0.5/prism-theme-synaptikcms.zip",
+            "version": "1.0.6",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/prism-v1.0.6/prism-theme-synaptikcms.zip",
             "name": "Prism",
             "description": "Vibrant flat-design theme with a 5-color palette, dark/light mode switcher, horizontal article cards, square color-flip project tiles, and clip-path scroll reveals.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/prism-v1.0.5/prism/preview.jpg",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/prism-v1.0.6/prism/preview.jpg",
             "info_url": "https://synaptikcms.com/theme-info/prism-theme/",
             "demo_url": "theme-info/prism-theme/"
         },
         "shebang": {
-            "version": "1.0.2",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/shebang-v1.0.2/shebang-theme-synaptikcms.zip",
+            "version": "1.0.3",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/shebang-v1.0.3/shebang-theme-synaptikcms.zip",
             "name": "Shebang",
             "description": "Monospace developer theme: terminal-inspired typography end to end, prompt-style navigation, dashed-border cards, indigo accent. System monospace stack only, automatic light/dark via prefers-color-scheme, no JavaScript required.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/shebang-v1.0.2/shebang/preview.webp"
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/shebang-v1.0.3/shebang/preview.webp"
         },
         "slab": {
-            "version": "1.0.2",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/slab-v1.0.2/slab-theme-synaptikcms.zip",
+            "version": "1.0.3",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/slab-v1.0.3/slab-theme-synaptikcms.zip",
             "name": "Slab",
             "description": "Neo-brutalist theme: thick black borders, hard offset shadows, no rounded corners, oversized uppercase headings on a cream background with an electric-lime accent. System fonts only, zero external requests, CSS-only mobile nav.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com",
-            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/slab-v1.0.2/slab/preview.webp"
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/slab-v1.0.3/slab/preview.webp"
         },
         "sudo": {
             "version": "1.0.2",
@@ -207,6 +207,15 @@
             "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/vitae-v1.0.3/vitae/preview.webp",
             "info_url": "https://synaptikcms.com/theme-info/vitae-theme/",
             "demo_url": "theme-info/vitae-theme/"
+        },
+        "meridian": {
+            "version": "1.0.0",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/meridian-v1.0.0/meridian-theme-synaptikcms.zip",
+            "name": "Meridian",
+            "description": "A serious corporate theme with 18 ready-made sections for the Visual Page Builder, page templates, partials and full styling of every CMS feature: shortcodes, columns, tabs, related items, galleries and search. EN, FR, ES.",
+            "author": "Synaptik",
+            "author_url": "https://synaptikcms.com",
+            "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/meridian-v1.0.0/meridian/preview.jpg"
         }
     },
     "plugins": {
@@ -222,8 +231,8 @@
             "info_url": "https://synaptikcms.com/plugin-info/analytics-plugin/"
         },
         "booking": {
-            "version": "1.1.9",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/booking-v1.1.9/booking-plugin-synaptikcms.zip",
+            "version": "1.1.10",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/booking-v1.1.10/booking-plugin-synaptikcms.zip",
             "name": "Booking",
             "description": "Standalone appointment booking module with calendar availability, admin approval workflow, callback requests, ICS calendar invites, and history of past appointments.",
             "author": "Synaptik",
@@ -233,8 +242,8 @@
             "info_url": "https://synaptikcms.com/plugin-info/booking-plugin/"
         },
         "comments": {
-            "version": "1.0.2",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/comments-v1.0.2/comments-plugin-synaptikcms.zip",
+            "version": "1.0.3",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/comments-v1.0.3/comments-plugin-synaptikcms.zip",
             "name": "Comments",
             "description": "Native comments for articles, pages, and projects, with moderation, one-level replies, and spam protection.",
             "author": "Synaptik",
@@ -255,10 +264,10 @@
             "info_url": "https://synaptikcms.com/plugin-info/cookie-consent-plugin/"
         },
         "formbuilder": {
-            "version": "1.0.5",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/formbuilder-v1.0.5/formbuilder-plugin-synaptikcms.zip",
+            "version": "1.0.6",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/formbuilder-v1.0.6/formbuilder-plugin-synaptikcms.zip",
             "name": "Form Builder",
-            "description": "Custom form builder with text, dropdown and checkbox fields. Submissions are saved on the server and emailed as a PDF summary to the site contact address.",
+            "description": "Visual form builder with text, URL, dropdown and checkbox fields, sections, notes and per-field widths. Submissions are saved on the server and emailed as a PDF summary to the site contact address.",
             "author": "Synaptik",
             "author_url": "https://synaptikcms.com/",
             "icon": "<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M7 8h10\"/><path d=\"M7 12h10\"/><path d=\"M7 16h6\"/>",
@@ -277,8 +286,8 @@
             "info_url": "https://synaptikcms.com/plugin-info/maintenance-plugin/"
         },
         "newsletter": {
-            "version": "1.0.7",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/newsletter-v1.0.7/newsletter-plugin-synaptikcms.zip",
+            "version": "1.0.8",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/newsletter-v1.0.8/newsletter-plugin-synaptikcms.zip",
             "name": "Newsletter",
             "description": "Email newsletter signup with double opt-in and a manual article digest sender.",
             "author": "Synaptik",
@@ -299,8 +308,8 @@
             "info_url": "https://synaptikcms.com/plugin-info/redirects-plugin/"
         },
         "reviews": {
-            "version": "1.0.5",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/reviews-v1.0.5/reviews-plugin-synaptikcms.zip",
+            "version": "1.0.6",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/reviews-v1.0.6/reviews-plugin-synaptikcms.zip",
             "name": "Reviews",
             "description": "Customer reviews with a manual admin-managed list, displayed as a carousel or grid via shortcode.",
             "author": "Synaptik",
@@ -331,8 +340,8 @@
             "color": "#f9a8d4"
         },
         "visual-page-builder": {
-            "version": "1.0.0",
-            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/visual-page-builder-v1.0.0/visual-page-builder-plugin-synaptikcms.zip",
+            "version": "1.0.1",
+            "download_url": "https://github.com/synaptikcms/synaptik-cms-plugins/releases/download/visual-page-builder-v1.0.1/visual-page-builder-plugin-synaptikcms.zip",
             "name": "Visual Page Builder",
             "description": "Visual section builder: add, reorder and edit page sections, colours, FAQ items and per-language text, with live preview.",
             "author": "Synaptik",
