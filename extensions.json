@@ -218,7 +218,7 @@
             "preview": "https://raw.githubusercontent.com/synaptikcms/synaptik-cms-themes/meridian-v1.0.0/meridian/preview.jpg"
         },
         "presence": {
-            "version": "1.0.2",
+            "version": "1.0.0",
             "download_url": "https://github.com/synaptikcms/synaptik-cms-themes/releases/download/presence-v1.0.2/presence-theme-synaptikcms.zip",
             "name": "Presence",
             "description": "Corporate theme for individual practices (therapists, coaches, consultants) with a slate-blue and terracotta palette, light editorial typography, a figure/ground circle motif, gentle scroll animations and a styled contact form. Homepage content is managed from a single data page; Approach and Sessions page templates use structured custom fields.",
